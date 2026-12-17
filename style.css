@@ -51,3 +51,13 @@ section.hero{grid-template-columns:1fr}
 .glance dl,.two,.cols{grid-template-columns:1fr}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+.sub{color:var(--blue);font-weight:600;margin:-.2rem 0 1rem;max-width:60ch}
+h4{margin:0 0 .4em;color:var(--gold);font-size:1rem}
+.cols.four{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
+.pow{max-width:70ch;margin:0}
+.pow dd{margin:0 0 .6rem}
+.motto{font:1.25rem Georgia,serif;letter-spacing:.12em;color:var(--blue);max-width:none}
+.five{list-style:none;padding:0;margin:1.5rem 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1.2rem}
+.five li{border-top:3px solid var(--gold);padding-top:.8rem;max-width:none}
+.five span{color:var(--gold);font:700 1.7rem Georgia,serif}
+.five h3{color:var(--blue);margin:.2rem 0;letter-spacing:.08em}
